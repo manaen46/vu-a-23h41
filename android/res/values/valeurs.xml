@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="nom">Vu à 23 h 41</string>
+<style name="Jeu" parent="@android:style/Theme.Material.NoActionBar"><item name="android:statusBarColor">#0c272d</item><item name="android:navigationBarColor">#0c272d</item><item name="android:windowBackground">@color/fond</item></style>
+<color name="fond">#12343b</color></resources>
