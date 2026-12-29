@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="fr.manaen46.vu2341" android:versionCode="1" android:versionName="1.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="fr.manaen46.vu2341" android:versionCode="2" android:versionName="2.0">
   <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34"/>
   <application android:label="@string/nom" android:icon="@mipmap/icone" android:theme="@style/Jeu" android:allowBackup="true">
     <activity android:name=".Principal" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize|uiMode|density" android:windowSoftInputMode="adjustResize">
