@@ -3,7 +3,7 @@
    verrous : applis fermées par un code. verrou sur une note, un mail ou un mémo. es : affaire tout en espagnol. */
 AFFAIRES.push(
 {
-  id: "notaire", neuf: 1, titre: "L'heure du notaire", lieu: "Montcairn, Auvergne", niveau: "Expert", nom: "Étienne Valcourt", tint: "#3d4a2c",
+  id: "notaire", titre: "L'heure du notaire", lieu: "Montcairn, Auvergne", niveau: "Expert", nom: "Étienne Valcourt", tint: "#3d4a2c",
   jour: "Vendredi 4 décembre", heure: "08:40", fond: "plaque",
   resume: "Un notaire au pied de son échelle, une horloge arrêtée, et quatre alibis presque parfaits.",
   dossier: "Étienne Valcourt, 64 ans, notaire, a été retrouvé inconscient jeudi soir au pied de l'échelle de sa bibliothèque. Tout le monde parle d'une chute. Le médecin, lui, a relevé la trace d'une main dans son dos. En tombant, Étienne a accroché l'horloge du bureau, qui s'est arrêtée. Sa femme, son fils, sa clerc et un client avaient tous une raison de lui en vouloir. Chacun a un alibi. L'un d'eux est faux, et un autre aussi, mais pas pour la même raison.",
@@ -68,7 +68,7 @@ AFFAIRES.push(
   dernier: ["Étienne", "J'ai fait remettre l'horloge en marche. Elle avance toujours. Hélène a renoncé."]
 },
 {
-  id: "zoneblanche", neuf: 1, titre: "Zone blanche", lieu: "Cévennes", niveau: "Expert", nom: "Salomé Ferrer", tint: "#5a2f3a",
+  id: "zoneblanche", titre: "Zone blanche", lieu: "Cévennes", niveau: "Expert", nom: "Salomé Ferrer", tint: "#5a2f3a",
   jour: "Lundi 21 décembre", heure: "07:55", fond: "radio",
   resume: "Une animatrice de radio rouvre une vieille disparition. Trois jours plus tard, elle ne répond plus.",
   dossier: "Salomé Ferrer, 27 ans, anime « Zone blanche », une émission sur les affaires oubliées. Depuis novembre, elle s'intéresse à Julien Astier, un lycéen de 17 ans disparu une nuit de juin. Un auditeur anonyme lui envoie des messages codés. Dimanche soir, elle est partie seule en montagne. Sa voiture a été retrouvée vide, son téléphone sur le siège. Il fait -6 °C là-haut.",
@@ -139,7 +139,7 @@ AFFAIRES.push(
   dernier: ["Irène Astier", "Je sais maintenant. On croit que cela ne change rien. Cela change tout. Merci."]
 },
 {
-  id: "cadiz", neuf: 1, es: 1, titre: "La copla robada", lieu: "Cádiz, España", niveau: "Expert, en espagnol", nom: "Julia Montero", tint: "#1d5f86",
+  id: "cadiz", es: 1, titre: "La copla robada", lieu: "Cádiz, España", niveau: "Expert, en espagnol", nom: "Julia Montero", tint: "#1d5f86",
   jour: "Sábado 14 de febrero", heure: "09:30", fond: "antifaz",
   resume: "La noche de la final del Carnaval, la letrista desaparece y otra agrupación canta su copla.",
   dossier: "Julia Montero, 29 años, escribe las letras de la chirigota « Los Relojeros ». Anoche, durante la gran final, la agrupación rival cantó antes que ellos una copla idéntica a la suya. Julia salió del teatro furiosa y nadie la ha vuelto a ver. Su móvil apareció en el camerino. Alguien vendió la letra. Y Julia, que no es tonta, sospechaba desde hacía días.",
@@ -207,7 +207,7 @@ AFFAIRES.push(
   dernier: ["Julia", "Hemos quedado segundos. ¡Segundos! Pero el teatro entero cantaba. Gracias, de verdad."]
 },
 {
-  id: "milonga", neuf: 1, es: 1, titre: "Fuego en la milonga", lieu: "Buenos Aires, Argentina", niveau: "Expert, en espagnol", nom: "Tomás Iriarte", tint: "#6b1f2a",
+  id: "milonga", es: 1, titre: "Fuego en la milonga", lieu: "Buenos Aires, Argentina", niveau: "Expert, en espagnol", nom: "Tomás Iriarte", tint: "#6b1f2a",
   jour: "Domingo 20 de diciembre", heure: "10:10", fond: "disco",
   resume: "Un salón de tango arde de noche. El músico al que todos acusan se esconde, y su celular habla por él.",
   dossier: "Tomás Iriarte, 31 años, toca el bandoneón en La Paloma Gris, una milonga de barrio. El sábado a la noche, el salón se incendió. No hubo heridos. Un vecino vio salir a Tomás corriendo y la policía lo busca. El dueño, Horacio Duarte, estaba en Madrid. Tomás se escondió, pero dejó su celular a una amiga con un papelito: « Yo no fui. Leé todo. »",
